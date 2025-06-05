@@ -1,0 +1,234 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#home {
+    width: 100%;
+    height: 100vh;
+    background-image: url('./bakery.jpg');
+    overflow: auto;
+}
+
+.home-content {
+    color: beige;
+    width: 60%;
+    margin: 0px auto;
+    text-align: center;
+    margin-top: 200px;
+}
+
+.home-content h1 {
+    margin: 20px 0px;
+}
+
+.home-content p {
+    margin-bottom: 30px;
+}
+
+.home-content button {
+    padding: 12px 17px;
+    border-radius: 5px;
+    color: beige;
+    border: none;
+}
+
+.home-content .btn1 {
+    background-color: burlywood;
+}
+
+.home-content .btn2 {
+    background-color: transparent;
+    border: 2px solid beige;
+}
+
+.parent {
+    width: 100%;
+    padding: 100px 0px;
+}
+
+.parent h1 {
+    padding: 20px 0px;
+}
+
+.parent p {
+    padding-bottom: 20px;
+}
+
+.image {
+    width: 27%;
+    height: 300px;
+    padding: 27px 70px;
+    float: left; 
+}
+
+.text {
+    width: 45%;
+    display: inline-block;
+    vertical-align: middle;
+    float: left;
+    margin: 30px 10px;
+}
+
+.clear-fix {
+    clear: both; 
+}
+
+.icon-list li {
+    display: block;
+}
+
+.icon-list li img {
+    border-radius: 50%;
+    width: 5%;
+    vertical-align: middle;
+    padding: 5px 5px;
+}
+
+.parent-2 {
+    width: 100%;
+    background-color: rgb(231, 230, 227);
+    padding: 50px 0px;
+}
+
+.text-2 {
+    width: 45%;
+    float: left; 
+    padding: 70px 70px;
+}
+
+.image-2 {
+    width: 27%;
+    height: 300px;
+    margin: auto 70px;
+    float: right; 
+}
+.parent-3 {
+    text-align: center;
+    padding: 60px 0px;
+}
+
+.parent-3 h1 {
+    padding-bottom: 10px;
+}
+
+.parent-3 h2 {
+    padding: 10px 10px;
+}
+
+.baking-items {
+    width: 100%;
+    overflow: hidden;
+    margin-left: 150px;
+    margin-right: 200px;
+}
+
+.baking-items div {
+    text-align: center;
+    width: 22%;
+    float: left;
+    margin: 0 20px; 
+}
+
+.baking-items img {
+    width: 100%;
+    height: 250px;
+}
+
+.baking-items p {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.parent-4 {
+    width: 100%;
+    background-color: rgb(231, 230, 227);
+}
+
+.parent-4 p {
+    margin:20px 0px;
+}
+.text-4 {
+    width: 45%;
+    float: left; 
+    padding: 70px 70px;
+}
+
+.image-4 {
+    width: 27%;
+    height: 350px;
+    padding: 100px 100px;
+    float: right;
+}
+
+.parent-5 {
+    background-color: rgba(5, 5, 5, 0.795);
+    color: beige;
+    padding: 70px;
+}
+.parent-5 {
+    background-color: rgba(5, 5, 5, 0.795);  
+    color: beige;
+    padding: 70px;
+  
+}
+
+.about-us {
+    display: inline-block;
+    width: 16%;
+    padding: 30px 30px;
+    vertical-align:middle;
+}
+
+.about-us h3{padding:20px 0px; }
+
+.special {
+     
+    display: inline-block;
+    width: 17%;
+    padding: 30px 30px;
+    vertical-align: top;
+}
+.special h3{ padding:20px 0px;}
+
+.special li{ padding: 7px;}
+
+.opening-hours{
+    display: inline-block;
+    width: 17%;
+    padding: 30px 30px;
+    vertical-align: top;
+}
+
+.opening-hours h3{ padding:20px 0px; }
+
+.opening-hours li{ padding: 7px; }
+
+.contact-details{
+    display: inline-block;
+    width: 25%;
+    padding: 30px 30px; 
+    vertical-align: top; 
+}
+.contact-details h3{ padding:20px 0px;}
+
+.contact-details li { display: block; }
+
+.contact-details li img {
+    border-radius: 50%;
+    width:7%;
+    padding: 10px 10px;
+}
+.parent-6{
+    background-color: rgba(9, 1, 1, 0.808);
+    text-align:center;
+    color:beige;
+    float:left;
+    width:100%
+    
+}
+
+.parent-6 img { height: 80px;
+margin-top:30px; }
+
+.parent-6 .logos { height:40px; }
