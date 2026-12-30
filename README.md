@@ -17,8 +17,8 @@ A bakery website built using HTML and CSS, featuring a welcoming homepage and mu
 
 ## Project Structure
 - `index.html` – Main webpage structure.
-- `style.css/` – Stylesheet files.
-- `Pics/` – Website images.
+- `css/style.css` – Main stylesheet.
+- `images/` – Website images.
 - `icons/` – Icons and visual assets.
 
 ## Getting Started
